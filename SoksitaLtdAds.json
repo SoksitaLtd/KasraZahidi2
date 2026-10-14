@@ -1,7 +1,7 @@
 {
   "AppRedirect": {
-    "status"     : false,
-    "redirectURL": "https://play.google.com/store/apps/details?id=com.spotify.music"
+    "status"     : true,
+    "redirectURL": "https://play.google.com/store/apps/details?id=com.Zahedi.Kasra.SoksitaLtd"
   },
   
   
@@ -24,10 +24,10 @@
 
       "AdPlacement": {
         
-        "AdMobBanner"         : "ca-app-pub-1043776732490279/2669007312",
-        "AdMobInterstitial"   : "ca-app-pub-1043776732490279/7729762303",
-        "AdMobNative"         : "ca-app-pub-1043776732490279/3790517296",
-        "AdMobOpenAd"         : "ca-app-pub-1043776732490279/1164353953",
+        "AdMobBanner"         : "",
+        "AdMobInterstitial"   : "",
+        "AdMobNative"         : "",
+        "AdMobOpenAd"         : "",
         
         "FacebookBanner"      : "",
         "FacebookInterstitial": "",
